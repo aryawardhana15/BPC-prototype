@@ -1,12 +1,12 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 
 const DEFAULT_USER = {
-  name: 'Sync.LN Admin',
+  name: 'Lintara Admin',
   email: 'admin@gov.id',
   role: 'government_admin',
 }
 
-const storageKey = 'sync-ln-user'
+const storageKey = 'lintara-user'
 
 const getStoredUser = () => {
   if (typeof window === 'undefined') return DEFAULT_USER

@@ -110,7 +110,7 @@ export const ChartWidget = ({
   description,
   data,
   dataKey = 'value',
-  gradientId = 'syncLnGradient',
+  gradientId = 'lintaraGradient',
   color = '#0066CC',
   keys = [],
   colors = [],
